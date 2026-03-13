@@ -14,8 +14,8 @@
 - 📍 Based in **Lagos, Nigeria**
 - 💼 **Open to:** Full-time | Contract | Remote roles
 - 🎯 **Focus areas:** Business Intelligence · Data Cleaning · Visualization
-- 📚 **Currently learning:** [e.g., SQL Advanced Queries / Python Pandas]
-- 🏭 **Background:** Experience in [e.g., retail, finance, Tech] analytics
+- 📚 **Currently learning:**  SQL Advanced Queries / Python Pandas
+- 🏭 **Background:** Experience in  retail, finance, Tech analytics
 
 ---
 
@@ -33,10 +33,10 @@
 
 ## 📂 Featured Projects
 
-### 🛒 End to End Coffee Shop Analytics - Profit, Demand and customer insights (https://github.com/Oluwatosin-Ogunwale/CoffeeShopProject)
+### 🛒 End to End Coffee Shop Analytics - Profit, Demand and customer insights [CoffeeShopProject](https://github.com/Oluwatosin-Ogunwale/CoffeeShopProject)
 > **Tools:** Excel · Pivot Tables · Dashboard · Data Cleaning
 > Analyzed 4 years of retail sales data across regions and product categories.
-> 📌 **Result:** Identified pricing problem best seller by volume was not the best seller by sale; recommended targeted price review and loyalty program redesign.
+> 📌 **Result:** Identified pricing problem best seller by volume was not the best seller by profit; recommended targeted price review and loyalty program redesign.
 
 
 ---
