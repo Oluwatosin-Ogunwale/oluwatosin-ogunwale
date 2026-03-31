@@ -14,7 +14,7 @@
 - 📍 Based in **Lagos, Nigeria**
 - 💼 **Open to:** Full-time | Contract | Remote roles
 - 🎯 **Focus areas:** Business Intelligence · Data Cleaning · Visualization
-- 📚 **Currently learning:**  SQL Advanced Queries / Python Pandas
+- 📚 **Currently learning:**   Python - Pandas
 - 🏭 **Background:** Experience in  retail, finance, Tech analytics
 
 ---
